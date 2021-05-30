@@ -1,6 +1,6 @@
 Welcome to the openvpn-user-admin-tools wiki!
 System environment:
-OS:centos,unbuntu
+OS:centos,ubuntu
 mail tools:heirloom-mailx
 othes:expect
 
